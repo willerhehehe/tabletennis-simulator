@@ -1,0 +1,3 @@
+interface:
+  display_name: "乒乓球动作重建与 Blender"
+  short_description: "从真人参考重建乒乓球动作，复用 Blender 骨架并校准球台碰撞与两跳球路"

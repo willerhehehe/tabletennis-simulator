@@ -1,0 +1,2523 @@
+{
+  "reference_author": "Greg Letts",
+  "reference_pages": [
+    "https://gregsttpages.com/guide-to-table-tennis/beginners-guide-to-table-tennis/basic-concepts-for-table-tennis-beginners/how-to-play-the-basic-strokes-of-table-tennis/how-to-serve-in-table-tennis/forehand-pendulum-backspin-sidespin-serve-side-view/",
+    "https://gregsttpages.com/guide-to-table-tennis/beginners-guide-to-table-tennis/basic-concepts-for-table-tennis-beginners/how-to-play-the-basic-strokes-of-table-tennis/how-to-serve-in-table-tennis/forehand-pendulum-backspin-sidespin-serve/"
+  ],
+  "pose_model": "MediaPipe Pose via OpenCV Zoo, hand-checked racket and wrists",
+  "methods": "The side stills are the primary observation. The front stills are a separate take, phase-aligned as a weak depth cue. Occluded and out-of-plane pose components are inferred. The fixed forehand surface was calibrated to the palm and jointly refitted across stages. The ball flight is illustrative. At contact we checked the face normal and estimated spin direction from relative tangential velocity. Timing and spin strength are not measurements of the original serve.",
+  "pixel_coordinates": {
+    "origin": "top left",
+    "side_size": [
+      397,
+      300
+    ],
+    "front_size": [
+      400,
+      300
+    ]
+  },
+  "world_coordinates": {
+    "unit": "m",
+    "origin": "table centre on floor",
+    "x": "positive toward player",
+    "z": "up"
+  },
+  "mean_side_fit_px": {
+    "right_elbow": 6.25,
+    "right_wrist": 3.51,
+    "blade_center": 2.86
+  },
+  "validation": {
+    "max_forehand_change_deg_per_video_frame": 5.14,
+    "min_forehand_palm_dot": 0.8665,
+    "ball": {
+      "type": "Illustrative flight; checked forehand contact geometry and tangential direction only",
+      "release_time": 0.318,
+      "release_position": [
+        1.60686229130609,
+        -0.639000308501116,
+        1.416372249172442
+      ],
+      "contacts": [
+        {
+          "name": "rubber",
+          "t": 0.951,
+          "p": [
+            1.9485392516302975,
+            -0.8972856158187474,
+            0.9648383677419209
+          ],
+          "local": [
+            0.01199999999999996,
+            -0.025000000000000088,
+            0.027000000000000003
+          ]
+        },
+        {
+          "name": "own",
+          "t": 1.17,
+          "p": [
+            0.71,
+            -0.55,
+            0.78
+          ]
+        },
+        {
+          "name": "far",
+          "t": 1.615,
+          "p": [
+            -0.53,
+            -0.46,
+            0.78
+          ]
+        }
+      ],
+      "estimated_spin_axis_not_speed": [
+        -4.725942017646302,
+        3.4940089785807817,
+        -4.058482353175954
+      ],
+      "blade_face_normal": [
+        -0.33404374472346154,
+        0.48614707670316176,
+        0.8075121029582766
+      ],
+      "tangential_relative_velocity": [
+        -4.794473869896719,
+        -5.171966020277423,
+        1.130351053244867
+      ]
+    }
+  },
+  "frames": [
+    {
+      "reference_frame": 1,
+      "stage": "侧身准备",
+      "animation_time_s": 0.0,
+      "side_image_px": {
+        "head": [
+          197.02,
+          68.52
+        ],
+        "left_shoulder": [
+          210.22,
+          76.03
+        ],
+        "right_shoulder": [
+          167.83,
+          68.21
+        ],
+        "left_elbow": [
+          211.89,
+          105.69
+        ],
+        "right_elbow": [
+          151.4,
+          93.53
+        ],
+        "left_wrist": [
+          206.0,
+          125.0
+        ],
+        "right_wrist": [
+          177.0,
+          109.0
+        ],
+        "left_hip": [
+          193.62,
+          125.89
+        ],
+        "right_hip": [
+          168.6,
+          122.67
+        ],
+        "left_knee": [
+          202.36,
+          157.6
+        ],
+        "right_knee": [
+          153.97,
+          151.67
+        ],
+        "left_ankle": [
+          196.8,
+          205.92
+        ],
+        "right_ankle": [
+          151.59,
+          192.06
+        ],
+        "left_heel": [
+          191.72,
+          212.33
+        ],
+        "right_heel": [
+          153.1,
+          197.68
+        ],
+        "left_toe": [
+          202.58,
+          222.43
+        ],
+        "right_toe": [
+          146.2,
+          209.5
+        ]
+      },
+      "side_blade_center_px": [
+        185.0,
+        120.0
+      ],
+      "side_visible_ball_approx_px": [
+        211,
+        127
+      ],
+      "front_image_px": {
+        "head": [
+          238.8,
+          113.7
+        ],
+        "left_shoulder": [
+          283.53,
+          131.89
+        ],
+        "right_shoulder": [
+          260.27,
+          108.95
+        ],
+        "left_elbow": [
+          267.58,
+          180.64
+        ],
+        "right_elbow": [
+          248.47,
+          136.55
+        ],
+        "left_wrist": [
+          223.47,
+          202.89
+        ],
+        "right_wrist": [
+          220.22,
+          164.69
+        ],
+        "left_hip": [
+          282.86,
+          180.1
+        ],
+        "right_hip": [
+          268.71,
+          165.51
+        ]
+      },
+      "joints_xyz_m": {
+        "head": [
+          1.595,
+          -0.785,
+          1.445
+        ],
+        "left_shoulder": [
+          1.461,
+          -0.877,
+          1.261
+        ],
+        "right_shoulder": [
+          1.795,
+          -0.868,
+          1.32
+        ],
+        "left_elbow": [
+          1.425,
+          -0.9,
+          0.974
+        ],
+        "right_elbow": [
+          1.937,
+          -0.963,
+          1.085
+        ],
+        "left_wrist": [
+          1.476,
+          -0.677,
+          0.853
+        ],
+        "right_wrist": [
+          1.742,
+          -0.868,
+          0.942
+        ],
+        "left_hip": [
+          1.617,
+          -0.977,
+          0.768
+        ],
+        "right_hip": [
+          1.771,
+          -0.987,
+          0.767
+        ],
+        "left_knee": [
+          1.539,
+          -0.735,
+          0.455
+        ],
+        "right_knee": [
+          1.971,
+          -0.836,
+          0.451
+        ],
+        "left_ankle": [
+          1.567,
+          -0.647,
+          0.065
+        ],
+        "right_ankle": [
+          1.968,
+          -0.94,
+          0.065
+        ],
+        "left_heel": [
+          1.584,
+          -0.695,
+          0.025
+        ],
+        "right_heel": [
+          1.954,
+          -0.989,
+          0.025
+        ],
+        "left_toe": [
+          1.56,
+          -0.518,
+          0.019
+        ],
+        "right_toe": [
+          2.048,
+          -0.837,
+          0.018
+        ]
+      },
+      "racket_center_xyz_m": [
+        1.6752,
+        -0.7545,
+        0.8974
+      ],
+      "racket_normal_xyz": [
+        -0.1707,
+        0.3269,
+        0.9295
+      ],
+      "joint_angles_rad": {
+        "flex_extension": -0.23854,
+        "lat_bending": -0.1097,
+        "axial_rotation": 0.02981,
+        "elv_angle_r": 0.13196,
+        "shoulder_elv_r": 0.40598,
+        "shoulder_rot_r": 1.17047,
+        "elbow_flexion_r": 1.57666,
+        "pro_sup_r": -1.17217,
+        "deviation_r": -0.145,
+        "flexion_r": -0.11038,
+        "elv_angle_l": 0.69575,
+        "shoulder_elv_l": 0.49992,
+        "shoulder_rot_l": 0.42066,
+        "elbow_flexion_l": 1.1561,
+        "pro_sup_l": -1.35453,
+        "deviation_l": -0.15572,
+        "flexion_l": 0.34998,
+        "hip_flexion_r": 0.46683,
+        "hip_adduction_r": -0.49406,
+        "hip_rotation_r": -0.4331,
+        "knee_angle_r": 0.81137,
+        "ankle_angle_r": 0.17984,
+        "subtalar_angle_r": 0.03844,
+        "hip_flexion_l": 0.63468,
+        "hip_adduction_l": -0.23099,
+        "hip_rotation_l": -0.56466,
+        "knee_angle_l": 0.4699,
+        "ankle_angle_l": -0.26829,
+        "subtalar_angle_l": 0.34907
+      }
+    },
+    {
+      "reference_frame": 2,
+      "stage": "抛球",
+      "animation_time_s": 0.38,
+      "side_image_px": {
+        "head": [
+          185.49,
+          53.14
+        ],
+        "left_shoulder": [
+          205.38,
+          73.4
+        ],
+        "right_shoulder": [
+          162.4,
+          69.18
+        ],
+        "left_elbow": [
+          210.29,
+          103.64
+        ],
+        "right_elbow": [
+          147.49,
+          98.57
+        ],
+        "left_wrist": [
+          192.0,
+          76.0
+        ],
+        "right_wrist": [
+          169.0,
+          100.0
+        ],
+        "left_hip": [
+          192.36,
+          130.95
+        ],
+        "right_hip": [
+          166.77,
+          129.25
+        ],
+        "left_knee": [
+          203.72,
+          166.68
+        ],
+        "right_knee": [
+          153.01,
+          165.91
+        ],
+        "left_ankle": [
+          198.59,
+          212.66
+        ],
+        "right_ankle": [
+          153.87,
+          199.99
+        ],
+        "left_heel": [
+          193.67,
+          219.03
+        ],
+        "right_heel": [
+          156.49,
+          204.11
+        ],
+        "left_toe": [
+          206.13,
+          229.66
+        ],
+        "right_toe": [
+          146.72,
+          216.78
+        ]
+      },
+      "side_blade_center_px": [
+        176.0,
+        104.0
+      ],
+      "side_visible_ball_approx_px": [
+        196,
+        63
+      ],
+      "front_image_px": {
+        "head": [
+          253.27,
+          90.58
+        ],
+        "left_shoulder": [
+          287.94,
+          111.41
+        ],
+        "right_shoulder": [
+          266.07,
+          104.47
+        ],
+        "left_elbow": [
+          277.6,
+          150.9
+        ],
+        "left_wrist": [
+          244.16,
+          159.25
+        ],
+        "left_hip": [
+          284.94,
+          171.94
+        ],
+        "right_hip": [
+          269.66,
+          162.1
+        ]
+      },
+      "joints_xyz_m": {
+        "head": [
+          1.682,
+          -0.924,
+          1.502
+        ],
+        "left_shoulder": [
+          1.525,
+          -0.954,
+          1.325
+        ],
+        "right_shoulder": [
+          1.861,
+          -0.959,
+          1.34
+        ],
+        "left_elbow": [
+          1.466,
+          -0.754,
+          1.122
+        ],
+        "right_elbow": [
+          2.019,
+          -1.049,
+          1.113
+        ],
+        "left_wrist": [
+          1.597,
+          -0.695,
+          1.338
+        ],
+        "right_wrist": [
+          1.799,
+          -0.918,
+          1.071
+        ],
+        "left_hip": [
+          1.639,
+          -0.938,
+          0.77
+        ],
+        "right_hip": [
+          1.793,
+          -0.95,
+          0.769
+        ],
+        "left_knee": [
+          1.534,
+          -0.702,
+          0.461
+        ],
+        "right_knee": [
+          1.974,
+          -0.806,
+          0.44
+        ],
+        "left_ankle": [
+          1.567,
+          -0.646,
+          0.066
+        ],
+        "right_ankle": [
+          1.968,
+          -0.94,
+          0.063
+        ],
+        "left_heel": [
+          1.586,
+          -0.693,
+          0.025
+        ],
+        "right_heel": [
+          1.957,
+          -0.992,
+          0.026
+        ],
+        "left_toe": [
+          1.55,
+          -0.518,
+          0.018
+        ],
+        "right_toe": [
+          2.054,
+          -0.842,
+          0.019
+        ]
+      },
+      "racket_center_xyz_m": [
+        1.7513,
+        -0.7901,
+        1.0416
+      ],
+      "racket_normal_xyz": [
+        -0.0854,
+        0.2436,
+        0.9661
+      ],
+      "joint_angles_rad": {
+        "flex_extension": -0.06575,
+        "lat_bending": -0.03762,
+        "axial_rotation": 0.04032,
+        "elv_angle_r": -0.40203,
+        "shoulder_elv_r": 0.63157,
+        "shoulder_rot_r": 1.16749,
+        "elbow_flexion_r": 2.06121,
+        "pro_sup_r": -1.23,
+        "deviation_r": -0.14499,
+        "flexion_r": -0.47549,
+        "elv_angle_l": 1.1232,
+        "shoulder_elv_l": 0.93621,
+        "shoulder_rot_l": 0.54755,
+        "elbow_flexion_l": 2.12187,
+        "pro_sup_l": -1.5,
+        "deviation_l": 0.31185,
+        "flexion_l": -0.61,
+        "hip_flexion_r": 0.43438,
+        "hip_adduction_r": -0.43994,
+        "hip_rotation_r": -0.35362,
+        "knee_angle_r": 0.82705,
+        "ankle_angle_r": 0.22424,
+        "subtalar_angle_r": -0.11719,
+        "hip_flexion_l": 0.61853,
+        "hip_adduction_l": -0.30423,
+        "hip_rotation_l": -0.60672,
+        "knee_angle_l": 0.57083,
+        "ankle_angle_l": -0.17186,
+        "subtalar_angle_l": 0.34907
+      }
+    },
+    {
+      "reference_frame": 3,
+      "stage": "抛球升到顶点",
+      "animation_time_s": 0.66,
+      "side_image_px": {
+        "head": [
+          166.18,
+          45.08
+        ],
+        "left_shoulder": [
+          192.23,
+          65.56
+        ],
+        "right_shoulder": [
+          150.37,
+          68.38
+        ],
+        "left_elbow": [
+          212.84,
+          88.25
+        ],
+        "right_elbow": [
+          138.93,
+          93.84
+        ],
+        "left_wrist": [
+          194.0,
+          93.0
+        ],
+        "right_wrist": [
+          142.0,
+          110.0
+        ],
+        "left_hip": [
+          187.88,
+          127.93
+        ],
+        "right_hip": [
+          163.36,
+          128.06
+        ],
+        "left_knee": [
+          199.18,
+          164.11
+        ],
+        "right_knee": [
+          151.72,
+          160.85
+        ],
+        "left_ankle": [
+          200.69,
+          211.88
+        ],
+        "right_ankle": [
+          157.29,
+          199.92
+        ],
+        "left_heel": [
+          197.13,
+          218.51
+        ],
+        "right_heel": [
+          161.66,
+          205.39
+        ],
+        "left_toe": [
+          207.93,
+          228.35
+        ],
+        "right_toe": [
+          149.97,
+          215.4
+        ]
+      },
+      "side_blade_center_px": [
+        137.0,
+        120.0
+      ],
+      "side_visible_ball_approx_px": [
+        181,
+        31
+      ],
+      "front_image_px": {
+        "head": [
+          261.55,
+          70.38
+        ],
+        "left_shoulder": [
+          286.93,
+          100.33
+        ],
+        "right_shoulder": [
+          279.34,
+          96.63
+        ],
+        "left_elbow": [
+          260.77,
+          143.58
+        ],
+        "left_wrist": [
+          225.42,
+          136.27
+        ],
+        "left_hip": [
+          286.0,
+          172.08
+        ],
+        "right_hip": [
+          279.0,
+          165.65
+        ]
+      },
+      "joints_xyz_m": {
+        "head": [
+          1.815,
+          -1.074,
+          1.517
+        ],
+        "left_shoulder": [
+          1.629,
+          -1.011,
+          1.374
+        ],
+        "right_shoulder": [
+          1.946,
+          -1.111,
+          1.319
+        ],
+        "left_elbow": [
+          1.446,
+          -0.867,
+          1.2
+        ],
+        "right_elbow": [
+          2.054,
+          -1.197,
+          1.063
+        ],
+        "left_wrist": [
+          1.59,
+          -0.652,
+          1.22
+        ],
+        "right_wrist": [
+          2.052,
+          -0.967,
+          0.945
+        ],
+        "left_hip": [
+          1.67,
+          -0.952,
+          0.79
+        ],
+        "right_hip": [
+          1.823,
+          -0.973,
+          0.789
+        ],
+        "left_knee": [
+          1.589,
+          -0.743,
+          0.454
+        ],
+        "right_knee": [
+          1.992,
+          -0.834,
+          0.45
+        ],
+        "left_ankle": [
+          1.567,
+          -0.647,
+          0.067
+        ],
+        "right_ankle": [
+          1.968,
+          -0.94,
+          0.065
+        ],
+        "left_heel": [
+          1.577,
+          -0.696,
+          0.025
+        ],
+        "right_heel": [
+          1.953,
+          -0.989,
+          0.025
+        ],
+        "left_toe": [
+          1.554,
+          -0.519,
+          0.019
+        ],
+        "right_toe": [
+          2.048,
+          -0.837,
+          0.018
+        ]
+      },
+      "racket_center_xyz_m": [
+        2.1204,
+        -0.8464,
+        0.9282
+      ],
+      "racket_normal_xyz": [
+        -0.2891,
+        0.3466,
+        0.8923
+      ],
+      "joint_angles_rad": {
+        "flex_extension": 0.04236,
+        "lat_bending": 0.07879,
+        "axial_rotation": -0.15758,
+        "elv_angle_r": -0.42179,
+        "shoulder_elv_r": 0.73051,
+        "shoulder_rot_r": 0.59693,
+        "elbow_flexion_r": 1.40044,
+        "pro_sup_r": -1.23,
+        "deviation_r": -0.145,
+        "flexion_r": -0.3134,
+        "elv_angle_l": 0.2423,
+        "shoulder_elv_l": 0.79924,
+        "shoulder_rot_l": 0.39995,
+        "elbow_flexion_l": 1.53466,
+        "pro_sup_l": -1.5,
+        "deviation_l": 0.43633,
+        "flexion_l": -0.3676,
+        "hip_flexion_r": 0.42974,
+        "hip_adduction_r": -0.38151,
+        "hip_rotation_r": -0.39629,
+        "knee_angle_r": 0.75992,
+        "ankle_angle_r": 0.20804,
+        "subtalar_angle_r": 0.00702,
+        "hip_flexion_l": 0.51793,
+        "hip_adduction_l": -0.26905,
+        "hip_rotation_l": -0.53026,
+        "knee_angle_l": 0.30933,
+        "ankle_angle_l": -0.30242,
+        "subtalar_angle_l": 0.29808
+      }
+    },
+    {
+      "reference_frame": 4,
+      "stage": "后引拍",
+      "animation_time_s": 0.83,
+      "side_image_px": {
+        "head": [
+          159.79,
+          55.67
+        ],
+        "left_shoulder": [
+          188.47,
+          63.37
+        ],
+        "right_shoulder": [
+          146.9,
+          71.7
+        ],
+        "left_elbow": [
+          211.41,
+          78.37
+        ],
+        "right_elbow": [
+          131.53,
+          93.33
+        ],
+        "left_wrist": [
+          205.0,
+          98.0
+        ],
+        "right_wrist": [
+          116.0,
+          96.0
+        ],
+        "left_hip": [
+          184.53,
+          127.88
+        ],
+        "right_hip": [
+          159.18,
+          129.41
+        ],
+        "left_knee": [
+          197.54,
+          164.09
+        ],
+        "right_knee": [
+          148.99,
+          165.38
+        ],
+        "left_ankle": [
+          201.74,
+          212.16
+        ],
+        "right_ankle": [
+          154.78,
+          198.54
+        ],
+        "left_heel": [
+          199.39,
+          219.24
+        ],
+        "right_heel": [
+          159.13,
+          202.85
+        ],
+        "left_toe": [
+          207.94,
+          228.43
+        ],
+        "right_toe": [
+          149.83,
+          214.24
+        ]
+      },
+      "side_blade_center_px": [
+        103.0,
+        94.0
+      ],
+      "side_visible_ball_approx_px": null,
+      "front_image_px": {
+        "head": [
+          251.49,
+          84.91
+        ],
+        "left_shoulder": [
+          291.27,
+          102.09
+        ],
+        "right_shoulder": [
+          271.48,
+          102.04
+        ],
+        "left_elbow": [
+          310.85,
+          141.15
+        ],
+        "left_wrist": [
+          286.92,
+          167.3
+        ],
+        "left_hip": [
+          297.12,
+          173.59
+        ],
+        "right_hip": [
+          280.04,
+          172.24
+        ]
+      },
+      "joints_xyz_m": {
+        "head": [
+          1.891,
+          -0.994,
+          1.52
+        ],
+        "left_shoulder": [
+          1.689,
+          -0.987,
+          1.386
+        ],
+        "right_shoulder": [
+          2.017,
+          -1.019,
+          1.319
+        ],
+        "left_elbow": [
+          1.438,
+          -0.998,
+          1.241
+        ],
+        "right_elbow": [
+          2.159,
+          -1.122,
+          1.087
+        ],
+        "left_wrist": [
+          1.503,
+          -0.771,
+          1.135
+        ],
+        "right_wrist": [
+          2.306,
+          -0.908,
+          1.088
+        ],
+        "left_hip": [
+          1.708,
+          -0.932,
+          0.794
+        ],
+        "right_hip": [
+          1.862,
+          -0.952,
+          0.793
+        ],
+        "left_knee": [
+          1.613,
+          -0.738,
+          0.454
+        ],
+        "right_knee": [
+          2.013,
+          -0.82,
+          0.444
+        ],
+        "left_ankle": [
+          1.567,
+          -0.647,
+          0.067
+        ],
+        "right_ankle": [
+          1.968,
+          -0.94,
+          0.065
+        ],
+        "left_heel": [
+          1.575,
+          -0.696,
+          0.025
+        ],
+        "right_heel": [
+          1.952,
+          -0.988,
+          0.025
+        ],
+        "left_toe": [
+          1.554,
+          -0.519,
+          0.019
+        ],
+        "right_toe": [
+          2.049,
+          -0.839,
+          0.018
+        ]
+      },
+      "racket_center_xyz_m": [
+        2.4286,
+        -0.8613,
+        1.1362
+      ],
+      "racket_normal_xyz": [
+        -0.4103,
+        0.3649,
+        0.8358
+      ],
+      "joint_angles_rad": {
+        "flex_extension": -0.01129,
+        "lat_bending": 0.10173,
+        "axial_rotation": 0.02551,
+        "elv_angle_r": -0.48437,
+        "shoulder_elv_r": 0.85211,
+        "shoulder_rot_r": -0.42006,
+        "elbow_flexion_r": 1.55243,
+        "pro_sup_r": -1.23,
+        "deviation_r": -0.145,
+        "flexion_r": -0.51,
+        "elv_angle_l": -0.22884,
+        "shoulder_elv_l": 0.90736,
+        "shoulder_rot_l": 0.48449,
+        "elbow_flexion_l": 1.56638,
+        "pro_sup_l": -0.46997,
+        "deviation_l": 0.04641,
+        "flexion_l": -0.10105,
+        "hip_flexion_r": 0.39089,
+        "hip_adduction_r": -0.34465,
+        "hip_rotation_r": -0.42189,
+        "knee_angle_r": 0.77653,
+        "ankle_angle_r": 0.2651,
+        "subtalar_angle_r": -0.01921,
+        "hip_flexion_l": 0.47594,
+        "hip_adduction_l": -0.29585,
+        "hip_rotation_l": -0.4947,
+        "knee_angle_l": 0.27345,
+        "ankle_angle_l": -0.29786,
+        "subtalar_angle_l": 0.33301
+      }
+    },
+    {
+      "reference_frame": 5,
+      "stage": "触球前",
+      "animation_time_s": 0.917,
+      "side_image_px": {
+        "head": [
+          162.74,
+          52.36
+        ],
+        "left_shoulder": [
+          188.57,
+          62.56
+        ],
+        "right_shoulder": [
+          144.73,
+          65.43
+        ],
+        "left_elbow": [
+          209.18,
+          74.74
+        ],
+        "right_elbow": [
+          123.06,
+          77.88
+        ],
+        "left_wrist": [
+          204.0,
+          89.0
+        ],
+        "right_wrist": [
+          134.0,
+          91.0
+        ],
+        "left_hip": [
+          179.86,
+          120.36
+        ],
+        "right_hip": [
+          154.51,
+          121.31
+        ],
+        "left_knee": [
+          194.73,
+          156.42
+        ],
+        "right_knee": [
+          145.55,
+          159.9
+        ],
+        "left_ankle": [
+          198.36,
+          203.84
+        ],
+        "right_ankle": [
+          152.16,
+          192.93
+        ],
+        "left_heel": [
+          195.82,
+          210.59
+        ],
+        "right_heel": [
+          156.68,
+          196.28
+        ],
+        "left_toe": [
+          204.86,
+          220.02
+        ],
+        "right_toe": [
+          146.85,
+          210.47
+        ]
+      },
+      "side_blade_center_px": [
+        129.0,
+        101.0
+      ],
+      "side_visible_ball_approx_px": null,
+      "front_image_px": {
+        "head": [
+          249.0,
+          92.67
+        ],
+        "left_shoulder": [
+          291.87,
+          105.67
+        ],
+        "right_shoulder": [
+          271.71,
+          105.55
+        ],
+        "left_elbow": [
+          316.5,
+          145.23
+        ],
+        "left_wrist": [
+          300.26,
+          176.1
+        ],
+        "left_hip": [
+          294.83,
+          175.58
+        ],
+        "right_hip": [
+          279.29,
+          173.18
+        ]
+      },
+      "joints_xyz_m": {
+        "head": [
+          1.856,
+          -0.918,
+          1.521
+        ],
+        "left_shoulder": [
+          1.686,
+          -0.965,
+          1.36
+        ],
+        "right_shoulder": [
+          2.018,
+          -0.947,
+          1.351
+        ],
+        "left_elbow": [
+          1.497,
+          -1.125,
+          1.208
+        ],
+        "right_elbow": [
+          2.195,
+          -1.136,
+          1.219
+        ],
+        "left_wrist": [
+          1.532,
+          -0.885,
+          1.12
+        ],
+        "right_wrist": [
+          2.153,
+          -0.935,
+          1.06
+        ],
+        "left_hip": [
+          1.766,
+          -0.939,
+          0.789
+        ],
+        "right_hip": [
+          1.921,
+          -0.95,
+          0.788
+        ],
+        "left_knee": [
+          1.657,
+          -0.768,
+          0.44
+        ],
+        "right_knee": [
+          2.05,
+          -0.808,
+          0.434
+        ],
+        "left_ankle": [
+          1.568,
+          -0.649,
+          0.068
+        ],
+        "right_ankle": [
+          1.968,
+          -0.94,
+          0.065
+        ],
+        "left_heel": [
+          1.573,
+          -0.699,
+          0.027
+        ],
+        "right_heel": [
+          1.95,
+          -0.987,
+          0.026
+        ],
+        "left_toe": [
+          1.555,
+          -0.522,
+          0.019
+        ],
+        "right_toe": [
+          2.053,
+          -0.842,
+          0.018
+        ]
+      },
+      "racket_center_xyz_m": [
+        2.1905,
+        -0.8053,
+        1.0261
+      ],
+      "racket_normal_xyz": [
+        -0.38,
+        0.3869,
+        0.8402
+      ],
+      "joint_angles_rad": {
+        "flex_extension": -0.07414,
+        "lat_bending": 0.00852,
+        "axial_rotation": 0.11544,
+        "elv_angle_r": -0.86506,
+        "shoulder_elv_r": 1.06729,
+        "shoulder_rot_r": 0.28994,
+        "elbow_flexion_r": 1.87637,
+        "pro_sup_r": -1.23,
+        "deviation_r": -0.145,
+        "flexion_r": -0.2486,
+        "elv_angle_l": -0.64726,
+        "shoulder_elv_l": 0.96972,
+        "shoulder_rot_l": 0.18891,
+        "elbow_flexion_l": 1.9624,
+        "pro_sup_l": -0.33224,
+        "deviation_l": 0.0155,
+        "flexion_l": -0.08037,
+        "hip_flexion_r": 0.39079,
+        "hip_adduction_r": -0.30448,
+        "hip_rotation_r": -0.48243,
+        "knee_angle_r": 0.84824,
+        "ankle_angle_r": 0.33058,
+        "subtalar_angle_r": -0.10446,
+        "hip_flexion_l": 0.42876,
+        "hip_adduction_l": -0.30296,
+        "hip_rotation_l": -0.407,
+        "knee_angle_l": 0.12326,
+        "ankle_angle_l": -0.39693,
+        "subtalar_angle_l": 0.34907
+      }
+    },
+    {
+      "reference_frame": 6,
+      "stage": "触球",
+      "animation_time_s": 0.966,
+      "side_image_px": {
+        "head": [
+          176.84,
+          67.15
+        ],
+        "left_shoulder": [
+          195.14,
+          72.13
+        ],
+        "right_shoulder": [
+          152.02,
+          70.32
+        ],
+        "left_elbow": [
+          213.41,
+          87.02
+        ],
+        "right_elbow": [
+          124.6,
+          80.11
+        ],
+        "left_wrist": [
+          208.0,
+          104.0
+        ],
+        "right_wrist": [
+          154.0,
+          104.0
+        ],
+        "left_hip": [
+          181.61,
+          126.02
+        ],
+        "right_hip": [
+          154.66,
+          126.54
+        ],
+        "left_knee": [
+          203.05,
+          160.48
+        ],
+        "right_knee": [
+          145.31,
+          164.58
+        ],
+        "left_ankle": [
+          197.37,
+          206.27
+        ],
+        "right_ankle": [
+          154.34,
+          199.59
+        ],
+        "left_heel": [
+          191.55,
+          212.23
+        ],
+        "right_heel": [
+          159.12,
+          202.73
+        ],
+        "left_toe": [
+          206.94,
+          224.47
+        ],
+        "right_toe": [
+          150.43,
+          218.82
+        ]
+      },
+      "side_blade_center_px": [
+        163.0,
+        117.0
+      ],
+      "side_visible_ball_approx_px": [
+        168,
+        114
+      ],
+      "front_image_px": {
+        "head": [
+          247.33,
+          96.32
+        ],
+        "left_shoulder": [
+          290.89,
+          107.97
+        ],
+        "right_shoulder": [
+          265.65,
+          105.88
+        ],
+        "left_elbow": [
+          315.01,
+          142.18
+        ],
+        "left_wrist": [
+          314.78,
+          178.22
+        ],
+        "left_hip": [
+          292.73,
+          164.53
+        ],
+        "right_hip": [
+          276.47,
+          164.82
+        ]
+      },
+      "joints_xyz_m": {
+        "head": [
+          1.781,
+          -0.911,
+          1.516
+        ],
+        "left_shoulder": [
+          1.639,
+          -0.962,
+          1.335
+        ],
+        "right_shoulder": [
+          1.971,
+          -0.942,
+          1.369
+        ],
+        "left_elbow": [
+          1.465,
+          -1.139,
+          1.182
+        ],
+        "right_elbow": [
+          2.178,
+          -1.064,
+          1.205
+        ],
+        "left_wrist": [
+          1.509,
+          -0.957,
+          1.003
+        ],
+        "right_wrist": [
+          2.004,
+          -1.029,
+          1.016
+        ],
+        "left_hip": [
+          1.767,
+          -0.957,
+          0.789
+        ],
+        "right_hip": [
+          1.921,
+          -0.946,
+          0.788
+        ],
+        "left_knee": [
+          1.625,
+          -0.762,
+          0.466
+        ],
+        "right_knee": [
+          2.06,
+          -0.814,
+          0.434
+        ],
+        "left_ankle": [
+          1.568,
+          -0.636,
+          0.09
+        ],
+        "right_ankle": [
+          1.969,
+          -0.939,
+          0.065
+        ],
+        "left_heel": [
+          1.599,
+          -0.684,
+          0.06
+        ],
+        "right_heel": [
+          1.946,
+          -0.986,
+          0.026
+        ],
+        "left_toe": [
+          1.532,
+          -0.523,
+          0.021
+        ],
+        "right_toe": [
+          2.057,
+          -0.846,
+          0.018
+        ]
+      },
+      "racket_center_xyz_m": [
+        1.9336,
+        -0.9377,
+        0.9381
+      ],
+      "racket_normal_xyz": [
+        -0.3566,
+        0.4853,
+        0.7983
+      ],
+      "joint_angles_rad": {
+        "flex_extension": -0.09093,
+        "lat_bending": -0.06235,
+        "axial_rotation": -0.02665,
+        "elv_angle_r": -0.53285,
+        "shoulder_elv_r": 0.85351,
+        "shoulder_rot_r": 1.31788,
+        "elbow_flexion_r": 1.66438,
+        "pro_sup_r": -1.16013,
+        "deviation_r": -0.145,
+        "flexion_r": -0.09335,
+        "elv_angle_l": -0.68161,
+        "shoulder_elv_l": 1.05303,
+        "shoulder_rot_l": 0.39413,
+        "elbow_flexion_l": 1.68172,
+        "pro_sup_l": -0.24528,
+        "deviation_l": 0.00518,
+        "flexion_l": -0.07347,
+        "hip_flexion_r": 0.31789,
+        "hip_adduction_r": -0.37817,
+        "hip_rotation_r": -0.69813,
+        "knee_angle_r": 0.84625,
+        "ankle_angle_r": 0.33851,
+        "subtalar_angle_r": -0.06907,
+        "hip_flexion_l": 0.55493,
+        "hip_adduction_l": -0.31808,
+        "hip_rotation_l": -0.68882,
+        "knee_angle_l": 0.27172,
+        "ankle_angle_l": -0.61889,
+        "subtalar_angle_l": 0.30919
+      }
+    },
+    {
+      "reference_frame": 7,
+      "stage": "收拍",
+      "animation_time_s": 1.075,
+      "side_image_px": {
+        "head": [
+          195.84,
+          65.53
+        ],
+        "left_shoulder": [
+          197.41,
+          79.59
+        ],
+        "right_shoulder": [
+          161.03,
+          73.45
+        ],
+        "left_elbow": [
+          204.68,
+          96.93
+        ],
+        "right_elbow": [
+          135.79,
+          93.88
+        ],
+        "left_wrist": [
+          210.0,
+          109.0
+        ],
+        "right_wrist": [
+          163.0,
+          114.0
+        ],
+        "left_hip": [
+          182.38,
+          135.3
+        ],
+        "right_hip": [
+          159.92,
+          134.63
+        ],
+        "left_knee": [
+          203.75,
+          165.18
+        ],
+        "right_knee": [
+          151.51,
+          175.57
+        ],
+        "left_ankle": [
+          190.61,
+          208.92
+        ],
+        "right_ankle": [
+          150.36,
+          195.25
+        ],
+        "left_heel": [
+          183.21,
+          214.78
+        ],
+        "right_heel": [
+          151.07,
+          196.16
+        ],
+        "left_toe": [
+          201.39,
+          224.32
+        ],
+        "right_toe": [
+          148.9,
+          212.31
+        ]
+      },
+      "side_blade_center_px": [
+        173.0,
+        127.0
+      ],
+      "side_visible_ball_approx_px": null,
+      "front_image_px": {
+        "head": [
+          248.12,
+          98.94
+        ],
+        "left_shoulder": [
+          299.73,
+          113.99
+        ],
+        "right_shoulder": [
+          260.7,
+          109.27
+        ],
+        "left_elbow": [
+          331.43,
+          145.92
+        ],
+        "left_wrist": [
+          326.76,
+          183.53
+        ],
+        "right_wrist": [
+          270.14,
+          165.19
+        ],
+        "left_hip": [
+          298.1,
+          179.17
+        ],
+        "right_hip": [
+          275.23,
+          175.12
+        ]
+      },
+      "joints_xyz_m": {
+        "head": [
+          1.712,
+          -0.958,
+          1.465
+        ],
+        "left_shoulder": [
+          1.615,
+          -1.005,
+          1.257
+        ],
+        "right_shoulder": [
+          1.921,
+          -0.897,
+          1.344
+        ],
+        "left_elbow": [
+          1.567,
+          -1.213,
+          1.058
+        ],
+        "right_elbow": [
+          2.119,
+          -0.902,
+          1.131
+        ],
+        "left_wrist": [
+          1.482,
+          -0.992,
+          0.955
+        ],
+        "right_wrist": [
+          1.946,
+          -0.91,
+          0.938
+        ],
+        "left_hip": [
+          1.776,
+          -0.896,
+          0.751
+        ],
+        "right_hip": [
+          1.92,
+          -0.841,
+          0.75
+        ],
+        "left_knee": [
+          1.577,
+          -0.69,
+          0.468
+        ],
+        "right_knee": [
+          2.046,
+          -0.623,
+          0.435
+        ],
+        "left_ankle": [
+          1.658,
+          -0.656,
+          0.077
+        ],
+        "right_ankle": [
+          2.019,
+          -0.859,
+          0.113
+        ],
+        "left_heel": [
+          1.695,
+          -0.694,
+          0.04
+        ],
+        "right_heel": [
+          2.017,
+          -0.918,
+          0.085
+        ],
+        "left_toe": [
+          1.584,
+          -0.555,
+          0.02
+        ],
+        "right_toe": [
+          2.094,
+          -0.758,
+          0.058
+        ]
+      },
+      "racket_center_xyz_m": [
+        1.8277,
+        -0.8531,
+        0.8913
+      ],
+      "racket_normal_xyz": [
+        -0.2542,
+        0.3445,
+        0.9037
+      ],
+      "joint_angles_rad": {
+        "flex_extension": -0.01161,
+        "lat_bending": -0.15685,
+        "axial_rotation": -0.04295,
+        "elv_angle_r": -0.4826,
+        "shoulder_elv_r": 0.54315,
+        "shoulder_rot_r": 1.46857,
+        "elbow_flexion_r": 1.44578,
+        "pro_sup_r": -1.23,
+        "deviation_r": -0.145,
+        "flexion_r": 0.26239,
+        "elv_angle_l": -0.90095,
+        "shoulder_elv_l": 1.02501,
+        "shoulder_rot_l": -0.08135,
+        "elbow_flexion_l": 1.80697,
+        "pro_sup_l": -0.21211,
+        "deviation_l": 0.00173,
+        "flexion_l": -0.07116,
+        "hip_flexion_r": 0.45221,
+        "hip_adduction_r": -0.50714,
+        "hip_rotation_r": -0.47871,
+        "knee_angle_r": 1.23054,
+        "ankle_angle_r": 0.3692,
+        "subtalar_angle_r": -0.34907,
+        "hip_flexion_l": 0.73342,
+        "hip_adduction_l": -0.27775,
+        "hip_rotation_l": -0.53533,
+        "knee_angle_l": 0.84652,
+        "ankle_angle_l": -0.04908,
+        "subtalar_angle_l": 0.12886
+      }
+    },
+    {
+      "reference_frame": 8,
+      "stage": "迈步还原",
+      "animation_time_s": 1.23,
+      "side_image_px": {
+        "head": [
+          191.67,
+          60.11
+        ],
+        "left_shoulder": [
+          184.05,
+          77.34
+        ],
+        "right_shoulder": [
+          157.39,
+          73.6
+        ],
+        "left_elbow": [
+          192.87,
+          100.83
+        ],
+        "right_elbow": [
+          145.73,
+          107.44
+        ],
+        "left_wrist": [
+          209.0,
+          100.0
+        ],
+        "right_wrist": [
+          183.0,
+          120.0
+        ],
+        "left_hip": [
+          175.13,
+          137.31
+        ],
+        "right_hip": [
+          156.35,
+          137.62
+        ],
+        "left_knee": [
+          199.36,
+          169.28
+        ],
+        "right_knee": [
+          151.25,
+          181.99
+        ],
+        "left_ankle": [
+          185.05,
+          209.4
+        ],
+        "right_ankle": [
+          124.92,
+          208.62
+        ],
+        "left_heel": [
+          177.59,
+          215.27
+        ],
+        "right_heel": [
+          119.9,
+          210.81
+        ],
+        "left_toe": [
+          200.19,
+          224.99
+        ],
+        "right_toe": [
+          126.87,
+          224.26
+        ]
+      },
+      "side_blade_center_px": [
+        193.0,
+        118.0
+      ],
+      "side_visible_ball_approx_px": null,
+      "front_image_px": {
+        "head": [
+          251.2,
+          99.44
+        ],
+        "left_shoulder": [
+          300.22,
+          114.07
+        ],
+        "right_shoulder": [
+          256.27,
+          117.76
+        ],
+        "left_elbow": [
+          330.26,
+          146.48
+        ],
+        "right_elbow": [
+          259.85,
+          148.21
+        ],
+        "left_wrist": [
+          334.85,
+          183.79
+        ],
+        "right_wrist": [
+          257.2,
+          171.73
+        ],
+        "left_hip": [
+          298.94,
+          184.07
+        ],
+        "right_hip": [
+          273.03,
+          182.13
+        ]
+      },
+      "joints_xyz_m": {
+        "head": [
+          1.769,
+          -0.801,
+          1.506
+        ],
+        "left_shoulder": [
+          1.704,
+          -0.919,
+          1.305
+        ],
+        "right_shoulder": [
+          1.935,
+          -0.676,
+          1.362
+        ],
+        "left_elbow": [
+          1.687,
+          -1.051,
+          1.047
+        ],
+        "right_elbow": [
+          2.003,
+          -0.65,
+          1.081
+        ],
+        "left_wrist": [
+          1.466,
+          -0.923,
+          1.081
+        ],
+        "right_wrist": [
+          1.774,
+          -0.705,
+          0.972
+        ],
+        "left_hip": [
+          1.819,
+          -0.802,
+          0.786
+        ],
+        "right_hip": [
+          1.938,
+          -0.704,
+          0.785
+        ],
+        "left_knee": [
+          1.615,
+          -0.689,
+          0.458
+        ],
+        "right_knee": [
+          2.022,
+          -0.511,
+          0.442
+        ],
+        "left_ankle": [
+          1.7,
+          -0.67,
+          0.067
+        ],
+        "right_ankle": [
+          2.21,
+          -0.659,
+          0.121
+        ],
+        "left_heel": [
+          1.743,
+          -0.695,
+          0.026
+        ],
+        "right_heel": [
+          2.25,
+          -0.704,
+          0.097
+        ],
+        "left_toe": [
+          1.597,
+          -0.592,
+          0.018
+        ],
+        "right_toe": [
+          2.218,
+          -0.529,
+          0.077
+        ]
+      },
+      "racket_center_xyz_m": [
+        1.6376,
+        -0.6776,
+        0.9746
+      ],
+      "racket_normal_xyz": [
+        0.0186,
+        0.2589,
+        0.9657
+      ],
+      "joint_angles_rad": {
+        "flex_extension": -0.08407,
+        "lat_bending": -0.11222,
+        "axial_rotation": 0.06444,
+        "elv_angle_r": 0.45161,
+        "shoulder_elv_r": 0.12,
+        "shoulder_rot_r": 1.20638,
+        "elbow_flexion_r": 1.351,
+        "pro_sup_r": -1.23,
+        "deviation_r": -0.145,
+        "flexion_r": 0.20133,
+        "elv_angle_l": -0.35035,
+        "shoulder_elv_l": 0.61618,
+        "shoulder_rot_l": -0.36611,
+        "elbow_flexion_l": 1.82006,
+        "pro_sup_l": -0.22941,
+        "deviation_l": 0.0,
+        "flexion_l": -0.07,
+        "hip_flexion_r": 0.2558,
+        "hip_adduction_r": -0.49223,
+        "hip_rotation_r": -0.19415,
+        "knee_angle_r": 0.87797,
+        "ankle_angle_r": 0.28396,
+        "subtalar_angle_r": -0.34907,
+        "hip_flexion_l": 0.5696,
+        "hip_adduction_l": -0.20675,
+        "hip_rotation_l": -0.49147,
+        "knee_angle_l": 0.74887,
+        "ankle_angle_l": 0.10826,
+        "subtalar_angle_l": 0.21439
+      }
+    },
+    {
+      "reference_frame": 9,
+      "stage": "迈步还原",
+      "animation_time_s": 1.37,
+      "side_image_px": {
+        "head": [
+          189.28,
+          56.96
+        ],
+        "left_shoulder": [
+          181.21,
+          76.89
+        ],
+        "right_shoulder": [
+          153.36,
+          73.1
+        ],
+        "left_elbow": [
+          191.83,
+          103.72
+        ],
+        "right_elbow": [
+          149.21,
+          109.85
+        ],
+        "left_wrist": [
+          207.0,
+          99.0
+        ],
+        "right_wrist": [
+          189.0,
+          118.0
+        ],
+        "left_hip": [
+          169.38,
+          136.21
+        ],
+        "right_hip": [
+          151.03,
+          137.46
+        ],
+        "left_knee": [
+          197.59,
+          168.67
+        ],
+        "right_knee": [
+          145.74,
+          181.41
+        ],
+        "left_ankle": [
+          183.99,
+          205.57
+        ],
+        "right_ankle": [
+          119.9,
+          225.51
+        ],
+        "left_heel": [
+          175.45,
+          211.23
+        ],
+        "right_heel": [
+          113.74,
+          231.52
+        ],
+        "left_toe": [
+          204.37,
+          219.85
+        ],
+        "right_toe": [
+          124.41,
+          240.65
+        ]
+      },
+      "side_blade_center_px": [
+        200.0,
+        112.0
+      ],
+      "side_visible_ball_approx_px": null,
+      "front_image_px": {
+        "head": [
+          255.77,
+          100.82
+        ],
+        "left_shoulder": [
+          303.59,
+          115.1
+        ],
+        "right_shoulder": [
+          248.25,
+          123.77
+        ],
+        "left_elbow": [
+          333.62,
+          149.39
+        ],
+        "right_elbow": [
+          243.19,
+          159.07
+        ],
+        "left_wrist": [
+          335.38,
+          190.26
+        ],
+        "right_wrist": [
+          245.47,
+          183.38
+        ],
+        "left_hip": [
+          298.02,
+          181.72
+        ],
+        "right_hip": [
+          266.7,
+          182.01
+        ]
+      },
+      "joints_xyz_m": {
+        "head": [
+          1.799,
+          -0.744,
+          1.502
+        ],
+        "left_shoulder": [
+          1.745,
+          -0.863,
+          1.3
+        ],
+        "right_shoulder": [
+          1.971,
+          -0.62,
+          1.369
+        ],
+        "left_elbow": [
+          1.648,
+          -0.941,
+          1.037
+        ],
+        "right_elbow": [
+          1.968,
+          -0.557,
+          1.085
+        ],
+        "left_wrist": [
+          1.501,
+          -0.754,
+          1.14
+        ],
+        "right_wrist": [
+          1.726,
+          -0.612,
+          1.01
+        ],
+        "left_hip": [
+          1.871,
+          -0.748,
+          0.787
+        ],
+        "right_hip": [
+          1.98,
+          -0.639,
+          0.786
+        ],
+        "left_knee": [
+          1.636,
+          -0.694,
+          0.465
+        ],
+        "right_knee": [
+          2.123,
+          -0.525,
+          0.425
+        ],
+        "left_ankle": [
+          1.7,
+          -0.69,
+          0.07
+        ],
+        "right_ankle": [
+          2.273,
+          -0.417,
+          0.07
+        ],
+        "left_heel": [
+          1.746,
+          -0.712,
+          0.03
+        ],
+        "right_heel": [
+          2.328,
+          -0.427,
+          0.037
+        ],
+        "left_toe": [
+          1.579,
+          -0.648,
+          0.019
+        ],
+        "right_toe": [
+          2.18,
+          -0.327,
+          0.024
+        ]
+      },
+      "racket_center_xyz_m": [
+        1.5941,
+        -0.6041,
+        1.0555
+      ],
+      "racket_normal_xyz": [
+        0.2816,
+        0.246,
+        0.9275
+      ],
+      "joint_angles_rad": {
+        "flex_extension": -0.10062,
+        "lat_bending": -0.12484,
+        "axial_rotation": -0.00832,
+        "elv_angle_r": 1.5436,
+        "shoulder_elv_r": 0.34141,
+        "shoulder_rot_r": 1.22081,
+        "elbow_flexion_r": 1.28316,
+        "pro_sup_r": -1.23,
+        "deviation_r": -0.145,
+        "flexion_r": 0.3906,
+        "elv_angle_l": 0.20682,
+        "shoulder_elv_l": 0.73626,
+        "shoulder_rot_l": -0.02907,
+        "elbow_flexion_l": 1.89475,
+        "pro_sup_l": -0.23837,
+        "deviation_l": -0.0,
+        "flexion_l": -0.07,
+        "hip_flexion_r": -0.05887,
+        "hip_adduction_r": -0.47631,
+        "hip_rotation_r": 0.1082,
+        "knee_angle_r": 0.0,
+        "ankle_angle_r": 0.09893,
+        "subtalar_angle_r": 0.15373,
+        "hip_flexion_l": 0.55026,
+        "hip_adduction_l": -0.31747,
+        "hip_rotation_l": -0.50594,
+        "knee_angle_l": 0.75587,
+        "ankle_angle_l": 0.08182,
+        "subtalar_angle_l": 0.0667
+      }
+    },
+    {
+      "reference_frame": 10,
+      "stage": "准备下一板",
+      "animation_time_s": 1.57,
+      "side_image_px": {
+        "head": [
+          177.84,
+          60.53
+        ],
+        "left_shoulder": [
+          158.38,
+          81.15
+        ],
+        "right_shoulder": [
+          152.31,
+          83.94
+        ],
+        "left_elbow": [
+          161.84,
+          111.58
+        ],
+        "right_elbow": [
+          151.88,
+          122.6
+        ],
+        "left_wrist": [
+          183.0,
+          110.0
+        ],
+        "right_wrist": [
+          192.0,
+          123.0
+        ],
+        "left_hip": [
+          153.59,
+          144.99
+        ],
+        "right_hip": [
+          144.33,
+          148.78
+        ],
+        "left_knee": [
+          186.82,
+          157.53
+        ],
+        "right_knee": [
+          143.51,
+          200.66
+        ],
+        "left_ankle": [
+          170.26,
+          202.58
+        ],
+        "right_ankle": [
+          114.66,
+          236.26
+        ],
+        "left_heel": [
+          162.25,
+          209.36
+        ],
+        "right_heel": [
+          105.85,
+          238.23
+        ],
+        "left_toe": [
+          192.13,
+          216.02
+        ],
+        "right_toe": [
+          128.98,
+          256.73
+        ]
+      },
+      "side_blade_center_px": [
+        201.0,
+        110.0
+      ],
+      "side_visible_ball_approx_px": null,
+      "front_image_px": {
+        "head": [
+          255.65,
+          89.87
+        ],
+        "left_shoulder": [
+          294.72,
+          111.46
+        ],
+        "right_shoulder": [
+          236.41,
+          118.81
+        ],
+        "left_elbow": [
+          322.24,
+          144.81
+        ],
+        "right_elbow": [
+          225.35,
+          156.55
+        ],
+        "left_wrist": [
+          317.86,
+          183.08
+        ],
+        "right_wrist": [
+          232.73,
+          179.38
+        ],
+        "left_hip": [
+          289.34,
+          184.92
+        ],
+        "right_hip": [
+          257.13,
+          186.71
+        ]
+      },
+      "joints_xyz_m": {
+        "head": [
+          1.912,
+          -0.624,
+          1.452
+        ],
+        "left_shoulder": [
+          1.941,
+          -0.779,
+          1.262
+        ],
+        "right_shoulder": [
+          1.991,
+          -0.445,
+          1.3
+        ],
+        "left_elbow": [
+          1.961,
+          -0.835,
+          0.978
+        ],
+        "right_elbow": [
+          1.927,
+          -0.435,
+          1.016
+        ],
+        "left_wrist": [
+          1.719,
+          -0.749,
+          1.011
+        ],
+        "right_wrist": [
+          1.689,
+          -0.532,
+          0.982
+        ],
+        "left_hip": [
+          1.982,
+          -0.64,
+          0.734
+        ],
+        "right_hip": [
+          2.049,
+          -0.501,
+          0.733
+        ],
+        "left_knee": [
+          1.727,
+          -0.778,
+          0.454
+        ],
+        "right_knee": [
+          2.116,
+          -0.323,
+          0.377
+        ],
+        "left_ankle": [
+          1.827,
+          -0.78,
+          0.067
+        ],
+        "right_ankle": [
+          2.323,
+          -0.209,
+          0.054
+        ],
+        "left_heel": [
+          1.876,
+          -0.779,
+          0.025
+        ],
+        "right_heel": [
+          2.381,
+          -0.2,
+          0.027
+        ],
+        "left_toe": [
+          1.698,
+          -0.788,
+          0.018
+        ],
+        "right_toe": [
+          2.218,
+          -0.127,
+          0.019
+        ]
+      },
+      "racket_center_xyz_m": [
+        1.564,
+        -0.54,
+        1.0424
+      ],
+      "racket_normal_xyz": [
+        0.3532,
+        0.2948,
+        0.8879
+      ],
+      "joint_angles_rad": {
+        "flex_extension": -0.12643,
+        "lat_bending": -0.08228,
+        "axial_rotation": 0.24955,
+        "elv_angle_r": 1.61377,
+        "shoulder_elv_r": 0.46229,
+        "shoulder_rot_r": 0.75151,
+        "elbow_flexion_r": 1.20284,
+        "pro_sup_r": -1.14529,
+        "deviation_r": -0.145,
+        "flexion_r": 0.32404,
+        "elv_angle_l": 0.30772,
+        "shoulder_elv_l": 0.35962,
+        "shoulder_rot_l": 0.212,
+        "elbow_flexion_l": 1.77686,
+        "pro_sup_l": -0.23276,
+        "deviation_l": 0.0,
+        "flexion_l": -0.07,
+        "hip_flexion_r": 0.03816,
+        "hip_adduction_r": -0.49896,
+        "hip_rotation_r": 0.1579,
+        "knee_angle_r": 0.35724,
+        "ankle_angle_r": 0.27911,
+        "subtalar_angle_r": -0.20179,
+        "hip_flexion_l": 0.5259,
+        "hip_adduction_l": -0.61429,
+        "hip_rotation_l": -0.59995,
+        "knee_angle_l": 0.98147,
+        "ankle_angle_l": 0.22515,
+        "subtalar_angle_l": 0.34304
+      }
+    }
+  ]
+}

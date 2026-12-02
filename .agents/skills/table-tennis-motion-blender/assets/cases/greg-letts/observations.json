@@ -1,0 +1,11 @@
+{
+  "source":"https://gregsttpages.com/guide-to-table-tennis/beginners-guide-to-table-tennis/basic-concepts-for-table-tennis-beginners/how-to-play-the-basic-strokes-of-table-tennis/how-to-serve-in-table-tennis/forehand-pendulum-backspin-sidespin-serve-side-view/",
+  "imageSize":[397,300],
+  "clock":"Ordered stills only; no original times measured.",
+  "observations":[
+    {"frame":6,"evidence":"Post-contact bright streak next to red rubber; heads screen-right and slightly down","streakCenters":[[176,114],[182,115],[188,115],[194,116],[200,117]],"suggests":"No pre-bounce upward hump."},
+    {"frame":7,"evidence":"V-shaped motion blur contains the first bounce; source labels End Of Follow Through","streakCenters":[[295,140],[298,143],[302,144],[305,144],[307,144],[310,142],[314,141],[317,140]],"centerPixelRange":[[301,143],[306,145]],"worldApprox":{"x":0.65,"y":-0.47,"tolerances":[0.1,0.16]}},
+    {"frame":8,"evidence":"Ball streak on the right image boundary, above the tape; source says just clearing the net","streakPixelRange":[[390,124],[396,126]],"bottomClearanceApproxM":[0.01,0.03],"phase":"Start of return to ready position."},
+    {"frames":[9,10],"evidence":"No reliable white ball; opponent half is outside the image. Opponent landing is inferred."}
+  ]
+}
